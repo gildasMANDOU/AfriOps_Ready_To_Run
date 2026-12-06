@@ -1,0 +1,16 @@
+*.joblib
+telemetry.csv
+__pycache__/
+.venv/
+backup.sql
+
+*.joblib
+telemetry.csv
+predictions.csv
+backup.sql
+__pycache__/
+.venv/
+.env
+.DS_Store
+*.tar
+*.zip
